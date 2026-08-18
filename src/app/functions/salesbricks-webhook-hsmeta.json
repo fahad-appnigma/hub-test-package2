@@ -1,0 +1,15 @@
+{
+  "uid": "salesbricks_webhook_receiver",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/SalesbricksWebhook.js",
+    "endpoint": {
+      "path": "/api/salesbricks/webhook",
+      "methods": ["POST"]
+    },
+    "secretKeys": [
+      "SALESBRICKS_API_TOKEN",
+      "HUBSPOT_PRIVATE_APP_TOKEN"
+    ]
+  }
+}

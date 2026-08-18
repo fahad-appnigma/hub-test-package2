@@ -3,23 +3,24 @@
   "type": "app",
   "config": {
     "name": "hub-package-2",
-    "description": "hub-package-2 HubSpot app",
-    "distribution": "marketplace",
+    "description": "Keeps HubSpot Deals and Companies in sync with Salesbricks orders, invoices and subscriptions in real time.",
+    "distribution": "private",
     "auth": {
-      "type": "oauth",
-      "redirectUrls": [
-        "https://example.com/oauth/callback"
-      ],
+      "type": "static",
       "requiredScopes": [
         "oauth",
-        "crm.objects.contacts.read"
+        "crm.objects.deals.read",
+        "crm.objects.deals.write",
+        "crm.objects.companies.read",
+        "crm.objects.companies.write"
       ],
       "optionalScopes": [],
       "conditionallyRequiredScopes": []
     },
     "permittedUrls": {
       "fetch": [
-        "https://api.hubapi.com"
+        "https://api.hubapi.com",
+        "https://api.salesbricks.com"
       ],
       "iframe": [],
       "img": []
