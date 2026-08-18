@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const path = require('path');
 
 const { IdempotencyStore, buildEventKey } = require(
-  path.join(__dirname, '..', 'src', 'app', 'functions', 'lib', 'idempotency.js'),
+  path.join(__dirname, '..', 'src', 'app', 'functions', 'SalesbricksWebhook.js'),
 );
 
 test('a repeated event key is reported as a duplicate', () => {

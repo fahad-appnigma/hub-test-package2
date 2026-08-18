@@ -1,0 +1,349 @@
+{
+  "deals": [
+    {
+      "name": "salesbricks_order_id",
+      "label": "Salesbricks Order ID",
+      "type": "string",
+      "fieldType": "text",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_order_stage",
+      "label": "Salesbricks Order Stage",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "building",
+          "value": "building",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "sent",
+          "value": "sent",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "closed",
+          "value": "closed",
+          "displayOrder": 2,
+          "hidden": false
+        },
+        {
+          "label": "closed_lost",
+          "value": "closed_lost",
+          "displayOrder": 3,
+          "hidden": false
+        }
+      ],
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_order_type",
+      "label": "Salesbricks Order Type",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "new_business",
+          "value": "new_business",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "renewal",
+          "value": "renewal",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "upsell",
+          "value": "upsell",
+          "displayOrder": 2,
+          "hidden": false
+        },
+        {
+          "label": "amendment",
+          "value": "amendment",
+          "displayOrder": 3,
+          "hidden": false
+        },
+        {
+          "label": "downgrade",
+          "value": "downgrade",
+          "displayOrder": 4,
+          "hidden": false
+        }
+      ],
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_arr",
+      "label": "Salesbricks ARR",
+      "type": "number",
+      "fieldType": "number",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_contract_value",
+      "label": "Salesbricks Contract Value",
+      "type": "number",
+      "fieldType": "number",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_billing_schedule",
+      "label": "Salesbricks Billing Schedule",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "monthly",
+          "value": "monthly",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "quarterly",
+          "value": "quarterly",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "semi_annually",
+          "value": "semi_annually",
+          "displayOrder": 2,
+          "hidden": false
+        },
+        {
+          "label": "annually",
+          "value": "annually",
+          "displayOrder": 3,
+          "hidden": false
+        },
+        {
+          "label": "all_upfront",
+          "value": "all_upfront",
+          "displayOrder": 4,
+          "hidden": false
+        }
+      ],
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_starts_at",
+      "label": "Salesbricks Starts At",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_ends_at",
+      "label": "Salesbricks Ends At",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_closed_at",
+      "label": "Salesbricks Closed At",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_auto_renews",
+      "label": "Salesbricks Auto Renews",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "Yes",
+          "value": "Yes",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "No",
+          "value": "No",
+          "displayOrder": 1,
+          "hidden": false
+        }
+      ],
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_payment_terms",
+      "label": "Salesbricks Payment Terms",
+      "type": "string",
+      "fieldType": "text",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_invoice_status",
+      "label": "Salesbricks Invoice Status",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "started",
+          "value": "started",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "paid",
+          "value": "paid",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "failed",
+          "value": "failed",
+          "displayOrder": 2,
+          "hidden": false
+        },
+        {
+          "label": "past_due",
+          "value": "past_due",
+          "displayOrder": 3,
+          "hidden": false
+        }
+      ],
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_invoice_paid_at",
+      "label": "Salesbricks Invoice Paid At",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "dealinformation"
+    },
+    {
+      "name": "salesbricks_invoice_due_at",
+      "label": "Salesbricks Invoice Due At",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "dealinformation"
+    }
+  ],
+  "companies": [
+    {
+      "name": "salesbricks_customer_id",
+      "label": "Salesbricks Customer ID",
+      "type": "string",
+      "fieldType": "text",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_customer_status",
+      "label": "Salesbricks Customer Status",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "active",
+          "value": "active",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "terminating",
+          "value": "terminating",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "terminated",
+          "value": "terminated",
+          "displayOrder": 2,
+          "hidden": false
+        }
+      ],
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_customer_since_date",
+      "label": "Salesbricks Customer Since",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_next_renewal_date",
+      "label": "Salesbricks Next Renewal Date",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_total_arr",
+      "label": "Salesbricks Total ARR",
+      "type": "number",
+      "fieldType": "number",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_total_committed_spend",
+      "label": "Salesbricks Total Committed Spend",
+      "type": "number",
+      "fieldType": "number",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_total_expected_renewal",
+      "label": "Salesbricks Total Expected Renewal Spend",
+      "type": "number",
+      "fieldType": "number",
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_billing_frequency",
+      "label": "Salesbricks Billing Frequency",
+      "type": "enumeration",
+      "fieldType": "select",
+      "options": [
+        {
+          "label": "monthly",
+          "value": "monthly",
+          "displayOrder": 0,
+          "hidden": false
+        },
+        {
+          "label": "quarterly",
+          "value": "quarterly",
+          "displayOrder": 1,
+          "hidden": false
+        },
+        {
+          "label": "semi_annually",
+          "value": "semi_annually",
+          "displayOrder": 2,
+          "hidden": false
+        },
+        {
+          "label": "annually",
+          "value": "annually",
+          "displayOrder": 3,
+          "hidden": false
+        },
+        {
+          "label": "all_upfront",
+          "value": "all_upfront",
+          "displayOrder": 4,
+          "hidden": false
+        }
+      ],
+      "groupName": "companyinformation"
+    },
+    {
+      "name": "salesbricks_termination_date",
+      "label": "Salesbricks Termination Date",
+      "type": "date",
+      "fieldType": "date",
+      "groupName": "companyinformation"
+    }
+  ]
+}

@@ -4,9 +4,9 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('path');
 
-const LIB = path.join(__dirname, '..', 'src', 'app', 'functions', 'lib');
-const handlers = require(path.join(LIB, 'handlers.js'));
-const { DEAL_PROPERTIES, COMPANY_PROPERTIES } = require(path.join(LIB, 'mappings.js'));
+const FN = path.join(__dirname, '..', 'src', 'app', 'functions');
+const handlers = require(path.join(FN, 'SalesbricksWebhook.js'));
+const { DEAL_PROPERTIES, COMPANY_PROPERTIES } = handlers;
 const { stubFetch } = require('./helpers');
 
 // The function reads its credentials from injected secrets; set them before the

@@ -4,12 +4,9 @@
   "config": {
     "name": "hub-package-2",
     "description": "Keeps HubSpot Deals and Companies in sync with Salesbricks orders, invoices and subscriptions in real time.",
-    "distribution": "marketplace",
+    "distribution": "private",
     "auth": {
-      "type": "oauth",
-      "redirectUrls": [
-        "https://example.com/oauth/callback"
-      ],
+      "type": "static",
       "requiredScopes": [
         "oauth",
         "crm.objects.deals.read",

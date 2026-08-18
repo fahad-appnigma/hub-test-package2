@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('path');
 
-const m = require(path.join(__dirname, '..', 'src', 'app', 'functions', 'lib', 'mappings.js'));
+const m = require(path.join(__dirname, '..', 'src', 'app', 'functions', 'SalesbricksWebhook.js'));
 
 test('enum normalisation collapses casing, spacing and separators', () => {
   assert.equal(m.normalizeEnum('Closed Lost'), 'closed_lost');

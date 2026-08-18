@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const crypto = require('crypto');
 const path = require('path');
 
-const signature = require(path.join(__dirname, '..', 'src', 'app', 'functions', 'lib', 'signature.js'));
+const signature = require(path.join(__dirname, '..', 'src', 'app', 'functions', 'SalesbricksWebhook.js'));
 
 const TOKEN = 'sb_test_api_token';
 const RAW = '{"event_type":"order.complete","order":{"id":"ord_1"}}';
