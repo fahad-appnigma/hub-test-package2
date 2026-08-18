@@ -1,0 +1,7 @@
+{
+  "name": "salesbricks-hubspot-sync-functions",
+  "version": "1.0.0",
+  "description": "Salesbricks -> HubSpot webhook receiver for hub-package-2",
+  "private": true,
+  "dependencies": {}
+}

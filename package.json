@@ -1,0 +1,10 @@
+{
+  "name": "hub-package-2",
+  "version": "1.0.0",
+  "description": "Salesbricks -> HubSpot sync app (hub-package-2). Tests only; the deployable app lives in src/.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
